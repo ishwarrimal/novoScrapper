@@ -1,0 +1,145 @@
+[
+    {
+    "additionalNotes": null,
+    "agentId": "0ONAEDFCgkOj99lNmXKzVl0zrc43",
+    "areaSize": 9,
+    "areaUnit": "sqft",
+    "createdAt": "2026-05-01T17:46:53.425497+00:00",
+    "customFields": [
+      {
+        "key": "Project Location",
+        "value": "DEVANAHALLI"
+      },
+      {
+        "key": "Total Land Area",
+        "value": "9 Acres"
+      },
+      {
+        "key": "No. of Villas",
+        "value": "118"
+      },
+      {
+        "key": "Towers and Floors",
+        "value": "G + 2 FLOOR"
+      },
+      {
+        "key": "Unit Variant",
+        "value": "4 BHK"
+      },
+      {
+        "key": "Possession Time.",
+        "value": "JUNE 2028"
+      },
+      {
+        "key": "Unit Type",
+        "value": "Size in sq ft"
+      },
+      {
+        "key": "PLOT SIZE",
+        "value": "30*40  & 30*50"
+      },
+      {
+        "key": "BUILT UP AREA",
+        "value": "3428 – 3874 SFT"
+      },
+      {
+        "key": "Amenities",
+        "value": "24/7 Security, ENTRY / EXIT, Garden, Gym, Gymnasium, Indoor Badminton Court, Indoor Games, Kids Play Area, Parking, Party Hall, Power Backup, Swimming Pool, Tennis Court, Visitors Parking"
+      }
+    ],
+    "description": null,
+    "locality": null,
+    "location": null,
+    "mediaUrls": [
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-1.webp",
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-6.webp",
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-5.webp",
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-4.webp",
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-3.webp",
+      "https://metroprop.in/wp-content/uploads/2025/01/merusri-2.webp"
+    ],
+    "orgId": "uX3SJdFLjjaXmfss6DJt",
+    "ownerName": null,
+    "ownerNumber": null,
+    "price": 39900000,
+    "propertyFor": "sale",
+    "propertyType": "villas",
+    "shareToken": "66d041c5-1e02-474b-a4d0-cb6cfa0b0ab5",
+    "title": "MERUSRI ANTELOPES – DEVANAHALLI",
+    "updatedAt": "2026-05-01T17:46:53.425497+00:00",
+    "userId": "0ONAEDFCgkOj99lNmXKzVl0zrc43"
+  },
+  {
+    "additionalNotes": null,
+    "agentId": "0ONAEDFCgkOj99lNmXKzVl0zrc43",
+    "areaSize": 3,
+    "areaUnit": "sqft",
+    "createdAt": "2026-05-01T17:46:53.425497+00:00",
+    "customFields": [
+      {
+        "key": "Project Location",
+        "value": "OFF THANISANDRA MAIN ROAD"
+      },
+      {
+        "key": "Total Land Area",
+        "value": "3.9 Acres"
+      },
+      {
+        "key": "No. of Villas",
+        "value": "138"
+      },
+      {
+        "key": "Towers and Floors",
+        "value": "B+G+4 Floors"
+      },
+      {
+        "key": "Possession Time",
+        "value": "Dec 2025"
+      },
+      {
+        "key": "Unit Type",
+        "value": "Size in sqft"
+      },
+      {
+        "key": "3BHK  + COVERED TERRACE",
+        "value": "1793 sqft"
+      },
+      {
+        "key": "3BHK + STUDY + TERRACE",
+        "value": "2040 sqft +120 sqft"
+      },
+      {
+        "key": "4BHK + GARDEN",
+        "value": "1944 sqft +409 sqft"
+      },
+      {
+        "key": "Amenities",
+        "value": "25 + Lifestyle Amenities"
+      }
+    ],
+    "description": null,
+    "locality": null,
+    "location": null,
+    "mediaUrls": [
+      "https://metroprop.in/wp-content/uploads/2024/09/03.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/01.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/02.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/04.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/05.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/06.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/07.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/08.jpg",
+      "https://metroprop.in/wp-content/uploads/2024/09/09.jpg"
+    ],
+    "orgId": "uX3SJdFLjjaXmfss6DJt",
+    "ownerName": null,
+    "ownerNumber": null,
+    "price": 18000000,
+    "propertyFor": "sale",
+    "propertyType": "villament",
+    "shareToken": "43d6b441-2b5f-44f2-8edc-ea7074643899",
+    "title": "HINDUJA EL JARDIN- 3&4 BHK VILLAMENTS",
+    "updatedAt": "2026-05-01T17:46:53.425497+00:00",
+    "userId": "0ONAEDFCgkOj99lNmXKzVl0zrc43"
+  }
+]
